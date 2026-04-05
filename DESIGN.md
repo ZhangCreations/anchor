@@ -1,13 +1,13 @@
-# Smart Chrome Blocker
+# Anchor
 
 Last verified against code: 2026-04-04
 
-Smart Chrome Blocker is a Manifest V3 Chrome extension that blocks distracting sites unless the live page content clearly matches one of the user's allowed topics.
+Anchor is a Manifest V3 Chrome extension that blocks distracting sites unless the live page content clearly matches one of the user's allowed topics.
 
 ## Current Source Layout
 
 ```text
-smart_chrome_blocker/
+Anchor/
 ├── AGENTS.md -> CLAUDE.md
 ├── CLAUDE.md
 ├── DESIGN.md

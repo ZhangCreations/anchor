@@ -21,7 +21,7 @@ let lastReviewedHostname = null;
 let activeReviewId = null;
 
 function log(...args) {
-  console.log('[SmartBlocker][content]', ...args);
+  console.log('[Anchor][content]', ...args);
 }
 
 function isExtensionPage(url) {
@@ -78,7 +78,7 @@ function ensureOverlay(url) {
   }
 
   const subtitle = overlay.querySelector('[data-role="subtitle"]');
-  if (subtitle) subtitle.textContent = `Smart Blocker is waiting for meaningful page content on ${new URL(url).hostname}.`;
+  if (subtitle) subtitle.textContent = `Anchor is waiting for meaningful page content on ${new URL(url).hostname}.`;
 
   if (!overlay.isConnected) {
     const root = document.documentElement || document.body;

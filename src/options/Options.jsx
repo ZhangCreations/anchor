@@ -77,7 +77,7 @@ function ChallengeGate({ onUnlock, duration }) {
   return (
     <div className="challenge-gate">
       <div className="gate-inner">
-        <h1>Smart Blocker Settings</h1>
+        <h1>Anchor Settings</h1>
         <p className="gate-subtitle">To modify settings, complete the challenge below.</p>
 
         {step === 'phrase' ? (
@@ -225,7 +225,7 @@ function SettingsPage({ onLock }) {
   return (
     <div className="settings-page">
       <header>
-        <h1>Smart Blocker Settings</h1>
+        <h1>Anchor Settings</h1>
         <div className="header-right">
           <span className="lock-status">{lockStatus}</span>
           <button className="btn ghost small" onClick={onLock}>Lock settings</button>
@@ -236,7 +236,7 @@ function SettingsPage({ onLock }) {
         <section>
           <h2>Extension</h2>
           <label className="toggle-row">
-            <span>Enable Smart Blocker</span>
+            <span>Enable Anchor</span>
             <label className="toggle">
               <input type="checkbox" checked={form.extensionEnabled} onChange={toggle('extensionEnabled')} />
               <span className="slider" />

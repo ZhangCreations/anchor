@@ -26,7 +26,7 @@ async function incrementDailyStat(key) {
 }
 
 function log(...args) {
-  console.log('[SmartBlocker][background]', ...args);
+  console.log('[Anchor][background]', ...args);
 }
 
 function normalizeUrl(url) {

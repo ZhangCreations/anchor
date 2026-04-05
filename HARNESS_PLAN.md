@@ -1,4 +1,4 @@
-# Harness Engineering Plan For Smart Chrome Blocker
+# Harness Engineering Plan For Anchor
 
 ## Summary
 
@@ -21,7 +21,7 @@ The most important investments for this repository are:
 ### Recommended doc layout
 
 ```text
-smart_chrome_blocker/
+Anchor/
 ├── AGENTS.md -> CLAUDE.md
 ├── CLAUDE.md
 ├── DESIGN.md

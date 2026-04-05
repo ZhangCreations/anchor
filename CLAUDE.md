@@ -1,4 +1,4 @@
-# Smart Chrome Blocker — Development Rules
+# Anchor — Development Rules
 
 ## Constants
 
@@ -52,4 +52,3 @@ When modifying any file, update inline comments, JSDoc, and any `.md` files an a
 - Reflecting renamed constants, removed fields, or new features in relevant `.md` files
 
 Documentation must be minimal — include only what is necessary to understand a decision or constraint that is not obvious from reading the code. Do not restate what the code already says, do not add historical notes, and do not pad `.md` files with context that will never be needed. Every sentence should earn its place.
-

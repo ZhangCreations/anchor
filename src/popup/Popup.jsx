@@ -34,7 +34,7 @@ export default function Popup() {
   return (
     <div className="popup">
       <div className="popup-header">
-        <h1>Smart Blocker</h1>
+        <h1>Anchor</h1>
         <span className={`badge ${enabled ? 'on' : 'off'}`}>{enabled ? 'ON' : 'OFF'}</span>
       </div>
 

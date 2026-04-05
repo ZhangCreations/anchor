@@ -1,6 +1,13 @@
-# Smart Blocker
+# Anchor
 
 A Chrome extension that blocks distracting websites but allows access when AI determines the page is genuinely relevant to your allowed topics. Disabling the extension requires completing a deliberate challenge to prevent impulsive bypasses.
+
+## Example use cases
+
+- Block `youtube.com`, but still allow system design talks, database lectures, and debugging tutorials.
+- Block `reddit.com`, but allow posts that are clearly about your current study topics, such as networking or interview prep.
+- Block social and entertainment domains during work hours, while still letting through documentation, technical writeups, and course pages that match your allowed topics.
+- Hard-block specific URLs like infinite feeds or known distraction routes, even if the rest of the site is reviewed by AI.
 
 ## How it works
 

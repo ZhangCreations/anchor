@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Smart Blocker",
+  "name": "Anchor",
   "version": "1.0.0",
   "description": "Block distracting sites with AI-powered topic exceptions.",
   "permissions": ["tabs", "storage", "scripting", "declarativeNetRequest"],
@@ -19,7 +19,7 @@
   ],
   "action": {
     "default_popup": "popup/index.html",
-    "default_title": "Smart Blocker",
+    "default_title": "Anchor",
     "default_icon": {
       "16": "icons/icon16.png",
       "48": "icons/icon48.png",

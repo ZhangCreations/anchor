@@ -2,7 +2,7 @@ import { getLlmCache, setLlmCache } from './storage.js';
 import { ANTHROPIC_API_URL, ANTHROPIC_VERSION, LLM_MAX_TOKENS, MAX_BODY_TEXT_CHARS } from './constants.js';
 
 function log(...args) {
-  console.log('[SmartBlocker][llm]', ...args);
+  console.log('[Anchor][llm]', ...args);
 }
 
 export function buildCacheKey(url, pageSnapshot, allowedTopics) {
