@@ -1,0 +1,24 @@
+{
+  "name": "smart-chrome-blocker",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vite build",
+    "lint": "eslint .",
+    "test": "node --test tests/*.test.mjs",
+    "check:docs": "node scripts/doc-check.mjs",
+    "harness:replay": "node scripts/replay-harness.mjs",
+    "check:harness": "node scripts/assert-replay-artifacts.mjs"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@crxjs/vite-plugin": "2.0.0-beta.26",
+    "@vitejs/plugin-react": "4.3.1",
+    "eslint": "9.38.0",
+    "vite": "5.4.11"
+  }
+}
