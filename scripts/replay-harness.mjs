@@ -8,13 +8,13 @@ const repoRoot = resolve(new URL('..', import.meta.url).pathname);
 const distDir = join(repoRoot, 'dist');
 const artifactRoot = join(repoRoot, 'tmp', 'replay-artifacts');
 const runDir = join(artifactRoot, new Date().toISOString().replaceAll(':', '-'));
-const chromePath = process.env.CHROME_PATH || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
+const chromePath = process.env.CHROME_PATH || process.env.CHROME_BIN || 'google-chrome';
 const durationMs = Number(process.env.HARNESS_DURATION_MS || 20000);
 const attachOnly = /^(1|true|yes)$/i.test(process.env.HARNESS_ATTACH_ONLY || '');
 const cdpPort = Number(process.env.CDP_PORT || 9222);
 const cdpHost = process.env.CDP_HOST || '127.0.0.1';
 const cdpBrowserWsUrl = process.env.CDP_BROWSER_WS_URL || '';
-const profileDir = attachOnly ? null : mkdtempSync(join(tmpdir(), 'smart-blocker-replay-'));
+const profileDir = attachOnly ? null : mkdtempSync(join(tmpdir(), 'anchor-replay-'));
 const replayUrls = process.argv.slice(2).length
   ? process.argv.slice(2)
   : ['https://www.wikipedia.org/', 'https://www.youtube.com/'];

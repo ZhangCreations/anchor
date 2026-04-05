@@ -72,29 +72,6 @@ Each line in the blocklist is either a domain or a full URL:
 npm run dev      # watch mode — rebuilds on file changes
 npm test         # run unit tests
 npm run check:docs
-npm run harness:replay
-```
-
-### Replay Harness
-
-The repo includes a Chrome DevTools Protocol replay harness in `scripts/replay-harness.mjs`. It captures:
-
-- page and service-worker logs
-- final DOM state
-- screenshots
-- artifact bundles under `tmp/replay-artifacts/`
-
-If Chrome can be launched directly by the harness:
-
-```bash
-npm run harness:replay -- "https://www.youtube.com/"
-```
-
-If Chrome must be launched manually first:
-
-```bash
-/Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome --user-data-dir=/tmp/smart-blocker-cdp --remote-debugging-port=9222 about:blank
-HARNESS_ATTACH_ONLY=1 CDP_PORT=9222 npm run harness:replay -- "https://www.youtube.com/"
 ```
 
 Key source files:
@@ -107,7 +84,6 @@ Key source files:
 | `src/shared/review-utils.js` | Review IDs, snapshot summaries, baseline comparison, timeout-rescue helpers |
 | `src/shared/domain-utils.js` | Blocklist matching (domain and exact URL) |
 | `src/shared/constants.js` | All tunable values — timing, limits, defaults |
-| `scripts/replay-harness.mjs` | CDP replay harness for logs, screenshots, and final-state capture |
 | `src/blocked/` | Block page UI (React) |
 | `src/options/` | Settings page with challenge gate (React) |
 | `src/popup/` | Toolbar popup — daily stats and enable toggle (React) |

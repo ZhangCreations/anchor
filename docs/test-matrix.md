@@ -29,7 +29,7 @@ Last verified against code: 2026-04-04
 ## Manual Attach-Only Workflow
 
 1. Start Chrome manually:
-   - `/Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome --user-data-dir=/tmp/smart-blocker-cdp --remote-debugging-port=9222 about:blank`
+   - `<your-chrome-binary> --user-data-dir=/tmp/anchor-cdp --remote-debugging-port=9222 about:blank`
 2. Verify CDP:
    - `curl http://127.0.0.1:9222/json/version`
 3. Run the harness:

@@ -113,7 +113,7 @@ Create a minimal repeatable browser harness so the extension can be validated ag
 ### Current operating guidance
 
 - In restricted environments, launching Chrome directly from the harness may fail even when Chrome and CDP work correctly on the local machine.
-- The reliable local path on macOS is:
+- A reliable local fallback is:
   - launch Chrome manually with `--remote-debugging-port=9222`
   - run the harness with `HARNESS_ATTACH_ONLY=1`
 - `DevTools listening on ws://...` confirms that CDP is available.
